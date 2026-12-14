@@ -1,0 +1,47 @@
+
+# =====================================
+# STM32CubeIDE
+# =====================================
+
+# Compiled firmware and build outputs
+STM32/Debug/
+STM32/Release/
+
+# Eclipse / STM32CubeIDE temporary files
+STM32/.metadata/
+STM32/.settings/
+
+# =====================================
+# ATtiny1616 - PlatformIO
+# =====================================
+
+# PlatformIO build files
+.pio/
+
+# =====================================
+# General C/C++ build files
+# =====================================
+
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.su
+
+# =====================================
+# Operating system files
+# =====================================
+
+.DS_Store
+Thumbs.db
+
+# =====================================
+# Editor temporary files
+# =====================================
+
+*.swp
+*.swo
+*~
